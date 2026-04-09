@@ -1,0 +1,245 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f7f7; 
+  color: #222; 
+}
+header {
+  background: linear-gradient(90deg, #fcf861 60%, #f7f7f7 100%); 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  box-shadow: 0 2px 12px #0001;
+}
+#logo1 {
+  height: 56px;;
+  border-radius: 12px;
+  position: relative;
+  bottom: 70px;
+  right: 10px;
+  box-shadow: 0 2px 8px #0002;
+}  
+        #seta {
+            position: relative;
+            bottom: 55px;
+            left: 240px;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 32px;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav a {
+            text-decoration: none;
+            color: #222; 
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: background 0.2s, color 0.2s;
+            font-size: 1.05em;
+            letter-spacing: 0.5px;
+        }
+        nav a:hover, nav ul li:hover > a {
+            background: #ffe066; 
+            color: #444; 
+            box-shadow: 0 2px 8px #0001;
+        }
+         #submenu {
+          display: none;
+          position: absolute;
+          top: 48px;
+          left: 0;
+          background: linear-gradient(120deg, #fffde7 80%, #fff9c4 100%);
+          box-shadow: 0 8px 32px #ffe60044, 0 2px 8px #0001;
+          border-radius: 12px;
+          min-width: 190px;
+          z-index: 20;
+          flex-direction: column;
+          padding: 10px 0;
+          border: 2px solid #ffe066;
+          animation: submenu-fade-in 0.22s ease;
+        }
+
+        #submenu li {
+          margin: 0;
+          padding: 0;
+        }
+
+        #submenu a {
+          padding: 12px 28px;
+          color: #5a4a1e;
+          font-weight: 500;
+          border-radius: 8px;
+          transition: background 0.18s, color 0.18s, padding 0.18s;
+          font-size: 1.04em;
+          letter-spacing: 0.2px;
+          display: block;
+        }
+
+        #submenu a:hover {
+          background: #fff176;
+          color: #222;
+          padding-left: 36px;
+        }
+
+        @keyframes submenu-fade-in {
+          from {
+            opacity: 0;
+            transform: translateY(10px) scale(0.98);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }}
+        #botoes {
+            display: flex;
+            gap: 18px;
+        }
+     #BOTAO1, #BOTAO2 {
+    background: #fffde7; 
+    color: #000000; 
+    padding: 10px 26px;
+    border-radius: 24px;
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid #ffe066; 
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    font-size: 1em;
+    box-shadow: 0 2px 8px #0001;
+}
+#BOTAO1:hover, #BOTAO2:hover {
+    background: #ffe066; 
+    color: #222; 
+    border-color: #b59f00; 
+} 
+#fund {
+    position: relative;
+    left: 570px;
+}
+main {
+  max-width: 900px;
+  margin: 48px auto 0 auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #0001;
+  min-height: 300px;
+}
+footer#pe {
+  background: linear-gradient(90deg, #fcf861 60%, #f7f7f7 100%); 
+  color: #222; 
+  text-align: center;
+  padding: 22px 0 18px 0;
+  font-size: 1.08em;
+  margin-top: 48px;
+  box-shadow: 0 -2px 12px #0001;
+  border-radius: 0 0 18px 18px;
+}
+.maing{
+background: white; 
+border-radius: 16px; 
+box-shadow: 0 2px 12px rgba(0,0,0,0.07); 
+padding: 32px 24px; 
+width: 300px;
+max-width: 350px; 
+flex: 1 1 320px;
+}
+#gustavo{
+    height: 500px;
+    width: 320px;
+}
+
+#alan{
+    height: 500px;
+    width: 320px;
+}
+
+#delicias_instagranficadas{
+ height: 20px;
+ width: 20px; 
+ position: relative;
+ left: 100px;
+}
+#rede{
+    position: relative;
+    left: 170px;
+    bottom: 45px;
+
+}
+
+@media (max-width: 900px) {
+    main {
+        max-width: 98vw;
+        padding: 18px 6vw;
+    }
+    header, footer#pe {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 8px;
+        gap: 12px;
+    }
+    #logo1 {
+        height: 44px;
+        bottom: 0;
+        right: 0;
+        margin-bottom: 8px;
+        margin-right: 0;
+    }
+    #seta {
+        display: none;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    nav a {
+        padding: 10px 12px;
+        font-size: 1em;
+    }
+    #botoes {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        margin-top: 10px;
+    }
+    #BOTAO1, #BOTAO2 {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+    main {
+        padding: 14px 2vw;
+        margin-top: 18px;
+    }
+    footer#pe {
+        font-size: 1em;
+        padding: 14px 0 12px 0;
+        border-radius: 0 0 12px 12px;
+        margin-top: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 8px 2vw;
+        font-size: 0.98em;
+    }
+    header, footer#pe {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+}

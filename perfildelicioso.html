@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Perfil</title>
+    <link rel="stylesheet" href="perfil.css">
+    <script src="perfil.js"></script>
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-avatar-wrapper">
+            <img id="avatar" src="gustavo.png" alt="Avatar do Usuário" class="profile-avatar">
+            <label for="avatarInput" class="edit-avatar-btn" title="Editar foto">✏️</label>
+            <input type="file" id="avatarInput" accept="image/*" onchange="changeAvatar(event)">
+        </div>
+        <div class="profile-name">Jacare123</div>
+        <div class="profile-email">jacare.legal123@email.com</div>
+        <div class="profile-info">
+            <div class="profile-info-item"><strong>Data de Nascimento:</strong><br>15/08/1995</div>
+            <div class="profile-info-item"><strong>Número:</strong><br>(11) 91234-5678</div>
+            <div class="profile-info-item"><strong>Senha:</strong><br>*********</div>
+        </div>
+        <a href="Delicias_fake.html"><button class="profile-edit-btn" >Voltar</button></a>
+        <a href="Delicias.html"><button class="profile-logout-btn">Sair da conta</button></a>
+    </div>
+
+</body>
+</html>

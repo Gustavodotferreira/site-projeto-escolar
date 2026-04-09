@@ -1,0 +1,131 @@
+:root {
+    --cor-marrom: #f3eb00;
+    --cor-marrom-claro: #fcf861;
+    --cor-rosa: #707070;
+    --cor-creme: #fff6e9;
+    --cor-branco: #fff;
+}
+body {
+    background: var(--cor-creme);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+            
+}
+.container {
+    max-width: 370px;
+    margin: 40px auto;
+    background: var(--cor-branco);
+    border-radius: 18px;
+    box-shadow: 0 4px 24px var(--cor-rosa);
+    padding: 32px 28px 24px 28px;
+}
+#logo {
+    display: block;
+    margin: 0 auto 18px auto;
+    width: 90px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px var(--cor-rosa);
+}
+h1 {
+    text-align: center;
+    color: var(--cor-marrom);
+    margin-bottom: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.campo_input {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    background: var(--cor-creme);
+    border-radius: 8px;
+    padding: 6px 12px;
+    border: 1px solid var(--cor-rosa);
+}
+.campo_input input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    font-size: 1rem;
+    padding: 8px 0;
+    color: black;
+}
+.campo_input img {
+    width: 22px;
+    margin-left: 8px;
+    opacity: 0.7;
+}
+select {
+    width: 100%;
+    padding: 10px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-rosa);
+    background: var(--cor-creme);
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+.botao {
+    width: 100%;
+    background: var(--cor-marrom);
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}.botao:hover {
+    background: var(--cor-marrom-claro);
+}
+.opcao {
+    text-align: center;
+    margin-bottom: 18px;
+}
+.opcao label {
+    color: black;
+    font-size: 0.97rem;
+}
+.opcao a {
+    color: rgb(233, 214, 2);
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 6px;
+    transition: color 0.2s;
+}
+.opcao a:hover {
+    color: var(--cor-marrom-claro);
+}
+#resposta {
+    display: none;
+}
+#data_nascimento {
+    width: 100%;
+    color: #888;
+    padding: 10px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-rosa);
+    background: var(--cor-creme);
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+.voltar{
+    background: var(--cor-marrom); 
+    color: #0a0a0a; 
+    padding: 10px 26px;
+    border-radius: 24px;
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid #fcca03; 
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    font-size: 1em;
+    box-shadow: 0 2px 8px #0001;
+}
+.voltar:hover {
+    background: var(--cor-marrom-claro); 
+    color: #222; 
+    border-color: #ffe100; 
+}       
+        

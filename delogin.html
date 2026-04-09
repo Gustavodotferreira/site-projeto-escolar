@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>login</title>
+    <link rel="stylesheet" href="delogin.css">
+    <script src="delogin.js"></script>  
+</head>
+<body>
+  <div class="container">
+        <img id="logo" src="WhatsApp Image 2025-05-28 at 11.02.32 AM.jpeg" alt="Logo">
+        <form method="post" action="delogin.html" onsubmit="return validarCadastro(event)">
+            <h1>Entrar</h1>
+            <div class="campo_input">
+                <input id="email" type="email" placeholder="Seu e-mail" autocomplete="username" required>
+                <img src="person_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="Usuário">
+            </div>
+            <div class="campo_input">
+                <input id="senha" type="password" placeholder="Sua senha" autocomplete="new-password" required>
+                <img src="lock_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="Senha">
+            </div>
+
+        <div class="opcao">
+            <label>
+                Esqueceu a sua senha?
+            </label>
+            <a href="delicascadastro.html">CRIAR CONTA</a>
+        </div>
+        
+        <input id="botao" class="botao" type="button" value="enviar">
+    </form>
+  </div>
+  <a href="delicias.html" class="voltar">Voltar</a>
+</body>
+</html>

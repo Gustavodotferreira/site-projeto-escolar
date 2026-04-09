@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="delicadastro.css">
+    <script src="delicascadastro.js" defer></script>
+    
+</head>
+
+<body>
+    <div class="container">
+        <img id="logo" src="WhatsApp Image 2025-05-28 at 11.02.32 AM.jpeg" alt="Logo">
+        <form method="post" action="delogin.html" onsubmit="return validarCadastro(event)">
+            <h1>Cadastre-se</h1>
+            <div class="campo_input">
+                <input id="email" type="email" placeholder="Seu e-mail" autocomplete="username" required>
+                <img src="person_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="Usuário">
+            </div>
+            <div class="campo_input">
+                <input id="senha" type="password" placeholder="Sua senha" autocomplete="new-password" required>
+                <img src="lock_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="Senha">
+            </div>
+            <div class="campo_input">
+                <input id="numero" type="tel" placeholder="Seu telefone" pattern="[0-9]{9,15}" required>
+                <img src="call_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="Telefone">
+            </div>
+           <div class="campo_input">
+                <input id="data_nascimento" type="date" placeholder="Data de nascimento" required>
+              
+            </div>
+            <div class="opcao">
+                <label>Já possui conta?</label>
+                <a href="delogin.html">ENTRAR</a>
+            </div>
+            <input class="botao" type="submit" value="Cadastrar">
+        </form>
+    </div>
+    <a href="delicias.html" class="voltar">Voltar</a>
+</body>
+
+</html>
